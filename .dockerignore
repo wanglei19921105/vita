@@ -1,0 +1,10 @@
+.next
+.next-run
+node_modules
+npm-debug.log*
+.git
+.gitignore
+README.md
+agent.md
+.env*
+coverage
